@@ -1,0 +1,50 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f5f7fa;
+}
+
+.main-nav {
+  background-color: #14284b;
+}
+
+.hero {
+  background-color: #1f3d6d;
+  color: white;
+  padding: 70px 0;
+}
+
+.cover {
+  height: 280px;
+  object-fit: contain;
+  padding: 10px;
+  background-color: #e9edf3;
+}
+
+.register-form {
+  max-width: 500px;
+  background-color: white;
+  padding: 25px;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+}
+
+.error {
+  color: #c62828;
+  font-size: 14px;
+  margin: 5px 0 12px;
+}
+
+footer {
+  background-color: #14284b;
+  color: white;
+}
+
+main {
+  flex: 1;
+}

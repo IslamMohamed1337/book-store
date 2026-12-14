@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Store</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-dark main-nav">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Book Store</a>
+        <div class="d-flex flex-wrap align-items-center gap-3">
+          <a class="nav-link text-white" href="index.html">Books</a>
+          <a class="nav-link text-white" href="cart.html">Cart</a>
+          <a class="nav-link text-white" href="purchases.html">Purchases</a>
+          <a class="nav-link text-white" href="signup.html">Sign Up</a>
+          <a class="nav-link text-white" href="login.html">Login</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero text-center">
+      <div class="container">
+        <h1>Find your next book</h1>
+        <p>Search, choose and buy books online.</p>
+        <a href="#books" class="btn btn-warning">Browse Books</a>
+      </div>
+    </section>
+
+    <section id="books" class="container py-5">
+      <h2 class="mb-4">Books</h2>
+
+      <div class="row g-2 mb-4">
+        <div class="col-md-8">
+          <input type="text" id="search" class="form-control" placeholder="Search by book name">
+        </div>
+        <div class="col-md-4">
+          <select id="category" class="form-select">
+            <option value="all">All categories</option>
+            <option value="programming">Programming</option>
+            <option value="science">Science</option>
+            <option value="novels">Novels</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="novels">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9780061122415-L.jpg" class="card-img-top cover" alt="The Alchemist cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">The Alchemist</h3>
+              <p class="text-muted small mb-2">Paulo Coelho | Novels</p>
+              <p class="card-text">A young shepherd travels from Spain to Egypt looking for a treasure and learns to follow his dream.</p>
+              <p class="fw-bold mt-auto">150 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="150">Buy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="novels">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg" class="card-img-top cover" alt="Pride and Prejudice cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">Pride and Prejudice</h3>
+              <p class="text-muted small mb-2">Jane Austen | Novels</p>
+              <p class="card-text">Elizabeth Bennet and Mr. Darcy must get past pride and first impressions to find love.</p>
+              <p class="fw-bold mt-auto">130 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="130">Buy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="novels">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg" class="card-img-top cover" alt="1984 cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">1984</h3>
+              <p class="text-muted small mb-2">George Orwell | Novels</p>
+              <p class="card-text">A man tries to think freely in a country where the government watches everyone.</p>
+              <p class="fw-bold mt-auto">140 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="140">Buy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="novels">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg" class="card-img-top cover" alt="To Kill a Mockingbird cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">To Kill a Mockingbird</h3>
+              <p class="text-muted small mb-2">Harper Lee | Novels</p>
+              <p class="card-text">A girl watches her father, a lawyer, defend a man treated unfairly because of his race.</p>
+              <p class="fw-bold mt-auto">160 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="160">Buy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="novels">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9780451526342-L.jpg" class="card-img-top cover" alt="Animal Farm cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">Animal Farm</h3>
+              <p class="text-muted small mb-2">George Orwell | Novels</p>
+              <p class="card-text">Farm animals take over from their owner, but their new leaders become just as unfair.</p>
+              <p class="fw-bold mt-auto">120 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="120">Buy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="novels">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg" class="card-img-top cover" alt="The Great Gatsby cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">The Great Gatsby</h3>
+              <p class="text-muted small mb-2">F. Scott Fitzgerald | Novels</p>
+              <p class="card-text">A rich and mysterious man tries to win back the woman he loved years ago.</p>
+              <p class="fw-bold mt-auto">135 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="135">Buy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="science">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg" class="card-img-top cover" alt="A Brief History of Time cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">A Brief History of Time</h3>
+              <p class="text-muted small mb-2">Stephen Hawking | Science</p>
+              <p class="card-text">A simple look at the Big Bang, black holes and the nature of time.</p>
+              <p class="fw-bold mt-auto">220 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="220">Buy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="science">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9780345539434-L.jpg" class="card-img-top cover" alt="Cosmos cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">Cosmos</h3>
+              <p class="text-muted small mb-2">Carl Sagan | Science</p>
+              <p class="card-text">A journey through space and the story of how humans came to understand it.</p>
+              <p class="fw-bold mt-auto">240 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="240">Buy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="science">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg" class="card-img-top cover" alt="Sapiens cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">Sapiens</h3>
+              <p class="text-muted small mb-2">Yuval Noah Harari | Science</p>
+              <p class="card-text">The history of humankind from early humans to the modern world.</p>
+              <p class="fw-bold mt-auto">260 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="260">Buy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="science">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9780198788607-L.jpg" class="card-img-top cover" alt="The Selfish Gene cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">The Selfish Gene</h3>
+              <p class="text-muted small mb-2">Richard Dawkins | Science</p>
+              <p class="card-text">Explains evolution by looking at it from the point of view of genes.</p>
+              <p class="fw-bold mt-auto">210 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="210">Buy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="programming">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg" class="card-img-top cover" alt="Clean Code cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">Clean Code</h3>
+              <p class="text-muted small mb-2">Robert C. Martin | Programming</p>
+              <p class="card-text">Practical advice for writing code that is easy to read and maintain.</p>
+              <p class="fw-bold mt-auto">450 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="450">Buy</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3 book" data-category="programming">
+          <article class="card h-100">
+            <img src="https://covers.openlibrary.org/b/isbn/9781593279509-L.jpg" class="card-img-top cover" alt="Eloquent JavaScript cover">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">Eloquent JavaScript</h3>
+              <p class="text-muted small mb-2">Marijn Haverbeke | Programming</p>
+              <p class="card-text">An introduction to JavaScript and programming with examples and exercises.</p>
+              <p class="fw-bold mt-auto">380 EGP</p>
+              <button type="button" class="btn btn-success w-100 buy" data-price="380">Buy</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <p id="noResults" class="alert alert-warning mt-4 d-none">No books found.</p>
+    </section>
+
+  </main>
+
+  <footer class="text-center py-3">
+    <p class="mb-0">Book Store - Web Development Project</p>
+  </footer>
+
+  <script src="js/books.js"></script>
+</body>
+</html>
